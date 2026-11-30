@@ -70,7 +70,7 @@ using ab_grid_t = XYval<int32_t, PhaseGridTag>;
 static constexpr int16_t zero_phase_mscnt_angle = 1024 / 8;
 
 // Part of the measured motor's final speed from which the stall is watched for
-static constexpr float measure_stall_watch_speed_ratio = 0.9f;
+static constexpr float measure_stall_watch_speed_ratio = 0.8f;
 
 // Number of measurement probes to average
 static constexpr int16_t measure_probe_n = 2;
